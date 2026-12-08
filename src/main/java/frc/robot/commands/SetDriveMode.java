@@ -32,7 +32,7 @@ public class SetDriveMode extends Command {
     public boolean isFinished() {
         logf("Set Drive mode to mode:%s\n", Robot.driveMode);
         // Robot.driveMode = Robot.DriveMode.OPERATOR_MILD;
-        Robot.driveArcade = false;
+        Robot.driveArcade = true;
         Robot.driveJoy = false;
         switch (Robot.driveMode) {
             case JOY_AGRESSIVE:
